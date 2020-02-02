@@ -6,6 +6,10 @@
 
 ## Current ideas
 
+* Don't always extract on JVM startup. See #Caching below.
+
+Otherwise:
+
 * Just as `scijava/native-lib-loader`, extract the requested library once from the `.jar` file to a temporary directory and load the shared files.
 * There seems to be few complaints. jssc is using it this way: [jssc/SerialNativeInterface.java#L88](https://github.com/java-native/jssc/blob/master/src/java/jssc/SerialNativeInterface.java#L88) 
 * If the extraction process involves bigger libraries and JVMs are started more frequently, this becomes a waste of CPU and IO, [as @tresf pointed out](https://github.com/java-native/libloader/issues/4#issuecomment-581005289).
