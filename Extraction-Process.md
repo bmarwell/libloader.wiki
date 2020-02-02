@@ -64,7 +64,7 @@ Things to keep in mind:
 * the arch directory must be part of the path, as someone tools could be started using a 32bit or 64bit JVM.
 
 
-So maybe: `MainClass` `-` `hash(full_path_of_jarfile)` `/` `architecture`
+So maybe: `MainClass` `/` `architecture`
 
 Which would result in:
- `SerialNativeConnector-${fullpathhash}/linux-x86_64-64/libjssc.so`
+ `SerialNativeConnector/linux-x86_64-64/libjssc.so`
