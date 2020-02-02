@@ -63,4 +63,8 @@ Things to keep in mind:
 * Maybe hash the source path name? jar files won't move that often.
 * the arch directory must be part of the path, as someone tools could be started using a 32bit or 64bit JVM.
 
-So maybe: `jssc-native-linux-ppcle_64-64-${fullpathhash}/linux-x86_64-64/libjssc.so`
+
+So maybe: `jarfile-name` `/` `architecture`
+
+Which would result in:
+ `jssc-native-linux-x86_64-64-${fullpathhash}/linux-x86_64-64/libjssc.so`
